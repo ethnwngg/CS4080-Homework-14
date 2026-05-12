@@ -1,0 +1,18 @@
+// Chapter 29 - Challenge Question 1
+
+class Animal {
+  fields name;
+
+  init(name) {
+    this.name = name;
+  }
+}
+
+class Dog < Animal {
+  fields breed;
+
+  init(name, breed) {
+    super.init(name);
+    this.breed = breed;
+  }
+}
